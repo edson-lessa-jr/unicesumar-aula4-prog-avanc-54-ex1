@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee
+         http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+         version="3.1">
+
+  <display-name>Servlet DTO JSP H2</display-name>
+
+  <!-- Inicializador para preparar o banco (H2) -->
+  <listener>
+    <listener-class>br.com.exemplo.config.AppInitializer</listener-class>
+  </listener>
+
+  <!-- Servlet de Listagem de Produtos -->
+  <servlet>
+    <servlet-name>ProdutoServlet</servlet-name>
+    <servlet-class>br.com.exemplo.web.ProdutoServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>ProdutoServlet</servlet-name>
+    <url-pattern>/produtos</url-pattern>
+  </servlet-mapping>
+
+  <welcome-file-list>
+    <welcome-file>index.jsp</welcome-file>
+  </welcome-file-list>
+</web-app>

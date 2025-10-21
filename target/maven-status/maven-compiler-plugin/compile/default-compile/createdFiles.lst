@@ -1,0 +1,7 @@
+br\com\exemplo\service\ProdutoService.class
+br\com\exemplo\dao\ProdutoDAO.class
+br\com\exemplo\dao\Database.class
+br\com\exemplo\config\AppInitializer.class
+br\com\exemplo\model\Produto.class
+br\com\exemplo\web\ProdutoServlet.class
+br\com\exemplo\dto\ProdutoDTO.class
